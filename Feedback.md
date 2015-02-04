@@ -1,0 +1,12 @@
+##Done Well
+* Testing: Implementation of BDD & TDD
+* UX: Use of flash messages
+* Models: Validation of a unique user and event combination
+* Models: The ability for users to CRUD and attendances & events using Active Record method
+
+##Needs Improvement
+* Create a Readme for your app, so people know what it does & how to use it!
+* Abstract JavaScript function definitions to .js files and use a <script> tag at the end of an html file to execute the page's unqiue behavior.
+* Abstract your styles to .css files rather than using HTML <style> tags
+* Link to the bootstrap CDN for production and download it into the vendor assets for development
+* Avoid linking to external images to increase load time
