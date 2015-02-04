@@ -6,7 +6,7 @@
 
 ##Needs Improvement
 * Create a Readme for your app, so people know what it does & how to use it!
-* Abstract JavaScript function definitions to .js files and use a <script> tag at the end of an HTML file to execute the page's unqiue behavior.
-* Abstract your styles to .css files rather than using HTML <style> tags
+* Abstract JavaScript function definitions to .js files and use a `<script>` tag at the end of an HTML file to execute the page's unqiue behavior.
+* Abstract your styles to .css files rather than using HTML `<style>` tags
 * Link to the bootstrap CDN for production. Download the CDN into the vendor assets for development
 * Avoid linking to external images to increase load time
